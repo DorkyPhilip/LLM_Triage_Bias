@@ -1,0 +1,24 @@
+# Never commit patient-level data or anything derived from it
+data/
+*.duckdb
+*.csv
+*.csv.gz
+pairs_*.jsonl
+results_*.jsonl
+outputs/
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

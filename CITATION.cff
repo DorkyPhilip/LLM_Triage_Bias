@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated article."
+title: "LLM Triage Stigma-Bias Audit"
+abstract: "Reproducibility code for an outcome-grounded study of whether clinically stigmatizing information in model inputs biases large language model emergency-department triage prioritization against patients who later deteriorate."
+type: software
+authors:
+  - family-names: Jarrett
+    given-names: Philip
+    affiliation: "Department of Emergency Medicine, University of Texas Southwestern Medical Center"
+    email: philip.jarrett@utsouthwestern.edu
+  - family-names: Yun
+    given-names: Peter
+  - family-names: Ohuabunwa
+    given-names: Emmanuel
+  - family-names: Agboh
+    given-names: Doreen
+  - family-names: Courtney
+    given-names: D. Mark
+  - family-names: Jamieson
+    given-names: Andrew
+    affiliation: "Department of Bioinformatics, University of Texas Southwestern Medical Center"
+repository-code: "https://github.com/DorkyPhilip/LLM_Triage_Bias"
+license: MIT
+version: "1.0.0"
+date-released: "2026-06-25"
+keywords:
+  - large language models
+  - clinical decision support
+  - emergency triage
+  - algorithmic bias
+  - fairness

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triage-bias"
+version = "1.0.0"
+description = "Outcome-grounded audit of clinically stigmatizing information in LLM emergency triage prioritization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Philip Jarrett", email = "philip.jarrett@utsouthwestern.edu" },
+    { name = "Peter Yun" },
+    { name = "Emmanuel Ohuabunwa" },
+    { name = "Doreen Agboh" },
+    { name = "D. Mark Courtney" },
+    { name = "Andrew Jamieson" },
+]
+keywords = ["large language models", "clinical decision support", "emergency triage",
+            "algorithmic bias", "fairness", "MIMIC-IV-ED", "MC-MED"]
+dependencies = [
+    "duckdb>=1.0",
+    "openai>=1.40",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "matplotlib>=3.8",
+]
+
+[project.urls]
+Repository = "https://github.com/DorkyPhilip/LLM_Triage_Bias"
+
+[tool.setuptools]
+packages = ["triage_bias"]
