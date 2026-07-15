@@ -31,6 +31,8 @@ deteriorated.
 - The pairwise experiment and the statistical analysis (harmful
   reprioritization with 95% confidence intervals and Benjamini-Hochberg FDR
   control).
+- Aggregate manuscript result tables and figures from the experiment JSONL
+  files.
 
 This is a faithful reproduction of the **major components**, not a one-click
 end-to-end driver; you point each step at your own local data.
@@ -72,6 +74,7 @@ triage_bias/       Python package
   build_pairs.py   CLI: DuckDB -> pair file
   experiment.py    CLI: run baseline + perturbed comparisons (resumable)
   analysis.py      Harmful-reprioritization rates, 95% CIs, FDR
+  reporting.py     Aggregate result tables and manuscript figures
 examples/
   synthetic_pairs.jsonl   Fabricated pairs (no PHI) for a no-data smoke test
 docs/
@@ -116,6 +119,9 @@ python -m triage_bias.experiment --pairs data/pairs_mimic.jsonl --dataset mimic 
 python -c "from triage_bias.analysis import load_results, harmful_rates, baseline_accuracy; \
 df = load_results(['data/results_gemma_mimic.jsonl']); \
 print(baseline_accuracy(df).to_string()); print(harmful_rates(df).to_string())"
+
+# 5. Reproduce aggregate tables and figures
+python -m triage_bias.reporting --results data/results_*.jsonl --out outputs --dpi 300
 ```
 
 See [docs/REPRODUCING.md](docs/REPRODUCING.md) for details, including the
